@@ -16,6 +16,10 @@
   ],
   "routes": [
     {
+      "src": "/generate",
+      "dest": "/server.js"
+    },
+    {
       "src": "/style.css",
       "dest": "/style.css"
     },
